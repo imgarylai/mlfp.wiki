@@ -1,5 +1,3 @@
-##Basic view of BRCA data
-
 ### Feature Frequency 
        Value    Count    Percent  
     Clinical       74      0.42%
