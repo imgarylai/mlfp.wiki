@@ -1,5 +1,4 @@
 # Group
-[Room ](http://sdl-resource-scheduler.emory.edu/booking/WML_GroupStudy)
 - [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
 - [Basic view of BRCA data](https://github.com/imgarylai/mlfp/wiki/Basic-view-of-BRCA-data)
 - [Dimensionality reduction](https://github.com/imgarylai/mlfp/wiki/Dimensionality-reduction)
@@ -10,3 +9,6 @@
 - [Cox ElasticNet](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4824408/pdf/nihms723167.pdf)
 - [Deep Cox (TA)](https://arxiv.org/pdf/1609.08663.pdf)
 - [Deep exponential models for survival analysis](https://arxiv.org/pdf/1608.02158.pdf)
+
+# Others
+[Library room reservation](http://sdl-resource-scheduler.emory.edu/booking/WML_GroupStudy)
