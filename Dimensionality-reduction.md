@@ -2,10 +2,14 @@
 Dimensionality reduction or dimension reduction is the process of reducing the number of random variables under consideration, and can be divided into **feature selection** and **feature extraction**.
   
  *  **feature selection**: select a subset of the original feature set.
-  * filter: **衡量**每个特征的重要性，然后对其进行排序，筛选的时候或者选择前N个，或者前%X, **衡量**的方法有PCA/FA/LDA
+  * filter: **衡量**每个特征的重要性，然后对其进行排序，筛选的时候或者选择前N个，或者前%X
+    * PCA/FA/LDA
   * wrapper: 将子集的选择看作是一个搜索寻优问题，生成不同的组合，对组合进行评价，再与其他的组合进行比较
+    * RandomForest
   * embedded: 
-  
+    * forward and backwards selection 
+    * Lasso
+    * Elastic Net
  *  **feature extraction**: build a new set of features from the original feature set. (some information is lost)
 
 
