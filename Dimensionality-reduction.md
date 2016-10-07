@@ -1,10 +1,15 @@
 ## Defination
 Dimensionality reduction or dimension reduction is the process of reducing the number of random variables under consideration, and can be divided into **feature selection** and **feature extraction**.
   
- *  **feature selection**: select a subset of the original feature set.    
+ *  **feature selection**: select a subset of the original feature set.
+  * filter
+  * wrapper
+  * embedded
+  
  *  **feature extraction**: build a new set of features from the original feature set. (some information is lost)
 
-## Method
+
+## Methods
 ### Linear:  
 
 - PCA (**P**rincipal **C**omponent **A**nalysis)  
