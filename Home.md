@@ -1,5 +1,12 @@
-Welcome to the mlfp wiki!
+# Group
 
 - [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
 - [Basic view of BRCA data](https://github.com/imgarylai/mlfp/wiki/Basic-view-of-BRCA-data)
 - [Dimensionality reduction](https://github.com/imgarylai/mlfp/wiki/Dimensionality-reduction)
+
+# Course resource
+
+- [KERNEL COX REGRESSION MODELS (SVM)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.13.4796&rep=rep1&type=pdf)
+- [Cox ElasticNet](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4824408/pdf/nihms723167.pdf)
+- [Deep Cox](https://arxiv.org/pdf/1609.08663.pdf)
+- [Deep exponential models for survival analysis](https://arxiv.org/pdf/1608.02158.pdf)
