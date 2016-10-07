@@ -8,5 +8,3 @@ Welcome to the mlfp wiki!
 
 **Presentation (25%)** A 20-minute team presentation of your project and findings. These will be scheduled for the last two regular class sessions and the final exam period.
 Team Reviews - due last class Each person will rate the contributions of their teammates from 1-5. The lowest review you receive will be dropped, and the remaining reviews will be averaged and used to weight your project score. You will receive your anonymized reviews in an email from the instructor. The instructor is available to mediate team disputes.  
-
-[Support_vector_machine](https://en.wikipedia.org/wiki/Support_vector_machine)
