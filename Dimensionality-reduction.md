@@ -24,3 +24,6 @@ Dimensionality reduction or dimension reduction is the process of reducing the n
 - LLE (**L**ocally **L**inear **E**mbedding)
 - LE (**L**aplacian **E**igenmap)
 - LPP (**L**ocality **P**reserving **P**rojections)
+
+## Reference:
+- [多种降维算法](http://chenrudan.github.io/blog/2016/04/01/dimensionalityreduction.html)
