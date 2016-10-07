@@ -5,6 +5,7 @@ Dimensionality reduction or dimension reduction is the process of reducing the n
   * filter: **衡量**每个特征的重要性，然后对其进行排序，筛选的时候或者选择前N个，或者前%X
     * PCA/FA/LDA
   * wrapper: 将子集的选择看作是一个搜索寻优问题，生成不同的组合，对组合进行评价，再与其他的组合进行比较
+    * SVM
     * RandomForest
   * embedded: 
     * forward and backwards selection 
