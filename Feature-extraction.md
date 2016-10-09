@@ -5,5 +5,5 @@
   - [3](http://deeplearning.net/tutorial/dA.html)
 
 ## CNN
-- (**C**onvolutional **N**eural **N**etworks)
+- CNN (**C**onvolutional **N**eural **N**etworks)
   - [CNN](http://deeplearning.net/tutorial/lenet.html)
