@@ -11,7 +11,7 @@ Dimensionality reduction or dimension reduction is the process of reducing the n
     * forward and backwards selection 
     * Lasso
     * Elastic Net
- *  **feature extraction**: build a new set of features from the original feature set. (some information is lost)
+ *  **feature extraction**: build a new set of features from the original feature set. 
 
 ## What is the difference between feature selection and dimensionality reduction?
 
