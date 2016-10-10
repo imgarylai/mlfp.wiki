@@ -10,3 +10,5 @@ f
  
 2) But recent studies show that optimizing the cox partial likelihood is equivalent to optimizing CI 
 所以wrapper方法同样实现了寻找一个模型的最优参数，因为在 wrapper方法中CI是衡量模型的预测能力的。
+
+3) Evaluating model performance: 以CI作为评估的baseline, 实现其他评估方法，
