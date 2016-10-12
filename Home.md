@@ -7,6 +7,9 @@
 - [Dimensionality reduction](https://github.com/imgarylai/mlfp/wiki/Dimensionality-reduction)
 - [Feature Extraction](https://github.com/imgarylai/mlfp/wiki/Feature-extraction)
 
+# Tools
+
+- [Python package for survival analysis](http://lifelines.readthedocs.io/en/latest/)
 
 # Course resource
 
