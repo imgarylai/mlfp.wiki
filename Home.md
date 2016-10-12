@@ -17,3 +17,6 @@
 
 # Others
 [Library room reservation](http://sdl-resource-scheduler.emory.edu/booking/WML_GroupStudy)
+
+# worth to read:help to understant why we use CI as an alternative method to measure our model performance 
+[A paper](http://papers.nips.cc/paper/3375-on-ranking-in-survival-analysis-bounds-on-the-concordance-index.pdf)
