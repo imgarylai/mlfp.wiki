@@ -5,7 +5,7 @@
 # Group
 - [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
 - [Basic view of BRCA data](https://github.com/imgarylai/mlfp/wiki/Basic-view-of-BRCA-data)
-- [Preprocessing] 
+- [Preprocessing](https://github.com/imgarylai/mlfp/wiki/Preprocessing)
 - [Dimensionality reduction](https://github.com/imgarylai/mlfp/wiki/Dimensionality-reduction)
 - [Feature Extraction](https://github.com/imgarylai/mlfp/wiki/Feature-extraction)
 
