@@ -20,6 +20,7 @@
 - [Deep Cox (TA)](https://arxiv.org/pdf/1609.08663.pdf)
 - [Deep exponential models for survival analysis](https://arxiv.org/pdf/1608.02158.pdf)
 - [CI vs likelyhood](http://papers.nips.cc/paper/3375-on-ranking-in-survival-analysis-bounds-on-the-concordance-index.pdf)  
+  
 # Others
 [Library room reservation](http://sdl-resource-scheduler.emory.edu/booking/WML_GroupStudy)
 
