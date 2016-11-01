@@ -1,6 +1,7 @@
-# Proposal
+# Proposal & Discussion
 - [First proposal - 2016/10/12](https://docs.google.com/document/d/1_1TxTtJzlv_GnQfbxr8VWWeJezyenDU2rHDLW-pHOU4/edit)
 - [First proposal feedback - 2016/10/13](https://github.com/imgarylai/mlfp/wiki/First-Proposal-Feedback) 
+- [Download Data](https://goo.gl/s4LcsO)
 
 # Group
 - [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
