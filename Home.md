@@ -3,7 +3,7 @@
 - [First proposal feedback - 2016/10/13](https://github.com/imgarylai/mlfp/wiki/First-Proposal-Feedback) 
 - [Download Data](https://goo.gl/s4LcsO)
 - [Cleaned Data](https://goo.gl/B6oN7f)
-
+- [Presentation](https://docs.google.com/presentation/d/1OYh_S0EGjaoOusgjjPFBwqomw6yZGRW3tpjmjZ9COOo/edit?usp=sharing)
 # Group
 - [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
 - [Basic view of BRCA data](https://github.com/imgarylai/mlfp/wiki/Basic-view-of-BRCA-data)
@@ -25,4 +25,3 @@
   
 # Others
 [Library room reservation](http://sdl-resource-scheduler.emory.edu/booking/WML_GroupStudy)
-
