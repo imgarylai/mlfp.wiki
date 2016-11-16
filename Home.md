@@ -2,7 +2,7 @@
 - [First proposal - 2016/10/12](https://docs.google.com/document/d/1_1TxTtJzlv_GnQfbxr8VWWeJezyenDU2rHDLW-pHOU4/edit)
 - [First proposal feedback - 2016/10/13](https://github.com/imgarylai/mlfp/wiki/First-Proposal-Feedback) 
 - [Presentation](https://docs.google.com/presentation/d/1OYh_S0EGjaoOusgjjPFBwqomw6yZGRW3tpjmjZ9COOo/edit?usp=sharing)
-- [Final Project Member Contributions [A template my previous group project]] (https://github.com/imgarylai/mlfp/wiki/Final-Project-Member-Contributions)
+- [Final Project Member Contributions [A template from my previous group project]] (https://github.com/imgarylai/mlfp/wiki/Final-Project-Member-Contributions)
 
 # Data
 - [Download Data](https://goo.gl/s4LcsO)
