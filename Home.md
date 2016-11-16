@@ -4,6 +4,7 @@
 - [Download Data](https://goo.gl/s4LcsO)
 - [Cleaned Data](https://goo.gl/B6oN7f)
 - [Presentation](https://docs.google.com/presentation/d/1OYh_S0EGjaoOusgjjPFBwqomw6yZGRW3tpjmjZ9COOo/edit?usp=sharing)
+- [Final Project Member Contributions [A template my previous group project]] ()
 
 # Group
 - [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
