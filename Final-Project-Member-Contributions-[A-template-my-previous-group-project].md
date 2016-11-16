@@ -1,6 +1,7 @@
 Final Project Member Contributions
 
 Group Members: XXX,XXX, XXX
+
 XXX- XXX help build the report and work on the simulations with the project. He was always giving input on how to use VANETs and how to transmit our idea effectively to a general audience. He also put input into making the PowerPoint and touching up the report to make it the best it could be.
 
 XXX- XXX helped build the report and add information that was instrumental to getting our idea across but also provided effective points that were easy to follow within the report. He also contributed to making adjustments to the PowerPoint presentation slides and helped correct any grammatical errors within the report. He was also always coordinating with group members and trying to prepare the coordination for the presentation. 
