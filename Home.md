@@ -21,7 +21,7 @@
 - [Python package for survival analysis](http://lifelines.readthedocs.io/en/latest/)
 
 # Course resource
-
+- [Stepwise](https://www.cs.princeton.edu/courses/archive/fall08/cos436/Duda/FS/FS_home.htm)
 - [KERNEL COX REGRESSION MODELS (SVM)](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.13.4796&rep=rep1&type=pdf)
 - [Cox ElasticNet](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4824408/pdf/nihms723167.pdf)
 - [Deep Cox (TA)](https://arxiv.org/pdf/1609.08663.pdf)
