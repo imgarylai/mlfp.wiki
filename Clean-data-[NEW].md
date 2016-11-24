@@ -14,4 +14,9 @@
 * mRNA_test       17097x199
 
 
-[Download here](https://www.dropbox.com/s/xeh0tiaz79y8m9p/clean.mat?dl=0)
+[Download here](https://www.dropbox.com/s/xeh0tiaz79y8m9p/clean.mat?dl=0)  
+
+
+IMPORTANT: 请在降维training后不要忘记保存空间映射关系，否则testing无法降维。
+如果空间映射关系只能作用于特定的样本数量，建议合并trainig和testing一块降维（I don't think this is cheating）
+
