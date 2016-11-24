@@ -4,7 +4,8 @@
 * Mutation_train  61x777
 * CNV_train       100x879
 * Protein_train   216x686
-* mRNA_train      17097x893
+* mRNA_train      17097x893  
+
 ###  199 Testing
 * Clinical_test   72x199
 * Mutation_test   61x199
