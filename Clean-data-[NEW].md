@@ -1,13 +1,16 @@
-Overview:  
-   
- 552~893 Training  
- 199 Testing
+## Overview:      
+###  552~893 Training  
+* Clinical_train  72x552
+* Mutation_train  61x777
+* CNV_train       100x879
+* Protein_train   216x686
+* mRNA_train      17097x893
+###  199 Testing
+* Clinical_test   72x199
+* Mutation_test   61x199
+* CNV_test        100x199
+* Protein_test    216x199
+* mRNA_test       17097x199
 
-
-* Clinical  72x552
-* Mutation  61x777
-* CNV       100x879
-* Protein   216x686
-* mRNA      17097x893
 
 [Download here](https://www.dropbox.com/s/xeh0tiaz79y8m9p/clean.mat?dl=0)
