@@ -1,5 +1,6 @@
 Project Report Specifics
-The written report should communicate the findings of your project in **8 pages or less** (not including figures, tables or bibliography). Use **1" margins and a 12 point Arial font**. You do not have to use all 8 pages.
+The written report should communicate the findings of your project in **8 pages or less** (not including figures, tables or bibliography). 
+Use **1" margins and a 12 point Arial font**. You do not have to use all 8 pages.
  
 The report should be structured like **a paper in a scientific journal** and contain the following sections:
 1. **Introduction** - Frame the problem - describe **its significance, cite existing relevant work, especially any work that inspired your (primary) approach.**
@@ -16,6 +17,7 @@ The report should be structured like **a paper in a scientific journal** and con
   
 A couple other points:
 -**Indicate who wrote each section** - you can insert your name in parentheses by subsection for example, or at the beginning of a paragraph.
+
 -**Submit an electronic archive of your code** (.tgz, .zip or other) along with a list of dependencies and instructions for building/compilation (if required).
  
 -Lee
