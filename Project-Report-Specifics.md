@@ -6,6 +6,7 @@ in **8 pages or less** (not including figures, tables or bibliography).
 Use **1" margins and a 12 point Arial font**. You do not have to use all 8 pages.
  
 The report should be structured like **a paper in a scientific journal** and contain the following sections:
+
 1. **Introduction** - Frame the problem - describe **its significance, cite existing relevant work, especially any work that inspired your (primary) approach.**
 
 2. **Methods** - **A concise description of your primary methods,** any data normalization procedures, software tools utilized etc. Mention your **secondary method as well (not a lot of detail required here).**
