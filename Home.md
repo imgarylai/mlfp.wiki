@@ -12,7 +12,7 @@
 # Data
 - [Download Data](https://goo.gl/s4LcsO)
 - [Cleaned Data](https://goo.gl/B6oN7f)
-- [Cleaned Data(new)](https://github.com/imgarylai/mlfp/wiki/Clean-data-%5BNEW%5D)
+- [Cleaned Data(final)](https://github.com/imgarylai/mlfp/wiki/Clean-data-%5BNEW%5D)
 
 # Group
 - [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
