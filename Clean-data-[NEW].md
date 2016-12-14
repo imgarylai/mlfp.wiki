@@ -1,22 +1,7 @@
-## Overview:      
-###  552~893 Training  
-* Clinical_train  72x552
-* Mutation_train  61x777
-* CNV_train       100x879
-* Protein_train   216x686
-* mRNA_train      17097x893  
-
-###  199 Testing
-* Clinical_test   72x199
-* Mutation_test   61x199
-* CNV_test        100x199
-* Protein_test    216x199
-* mRNA_test       17097x199
 
 
-[Download here](https://www.dropbox.com/s/xeh0tiaz79y8m9p/clean.mat?dl=0)  
 
-
-IMPORTANT: 请在降维training后不要忘记保存空间映射关系，否则testing无法降维。
+[BRCA](https://www.dropbox.com/s/mvdpg8wgmoebhh2/BRCA.mat?dl=0) 
+[GBMLGG](https://www.dropbox.com/s/2nm67awllra3tjx/GBMLGG.mat?dl=0) 
 
 
