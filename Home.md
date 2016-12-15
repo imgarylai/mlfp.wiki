@@ -13,8 +13,6 @@
  
 
 # Data
-- [Download Data](https://goo.gl/s4LcsO)
-- [Cleaned Data](https://goo.gl/B6oN7f)
 - [Cleaned Data(final)](https://github.com/imgarylai/mlfp/wiki/Clean-data-%5BFinal%5D)
 
 # Group
