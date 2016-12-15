@@ -5,6 +5,7 @@
 
 # Final report
 - [Final report(Google doc)](https://docs.google.com/document/d/1HiXTLzpYFIJQF3m2WsToZOyM2Ih_0OumRPxhDwBh444/edit?usp=sharing)
+- [Final report(Overleaf)] (https://www.overleaf.com/7343557fywjvdffzphp#/25423095/) 
 - [Final Project Member Contributions [A template from my previous group project, written by a native speaker]] (https://github.com/imgarylai/mlfp/wiki/Final-Project-Member-Contributions)
 - [Project Report Specifics](https://github.com/imgarylai/mlfp/wiki/Project-Report-Specifics)
 - [Result](https://github.com/imgarylai/mlfp/wiki/result)  
