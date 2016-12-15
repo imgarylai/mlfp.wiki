@@ -1,5 +1,3 @@
-[Imputation](https://en.wikipedia.org/wiki/Imputation_(statistics))
-
 ## General Project Feedback
 
 You should have all received your commented proposals. I just wanted to address some of the common points that came up and my concerns - we will also discuss in class.
