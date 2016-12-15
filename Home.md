@@ -13,7 +13,8 @@
  
 
 # Data
-- [Cleaned Data(final)](https://github.com/imgarylai/mlfp/wiki/Clean-data-%5BFinal%5D)
+- [Original Data]()
+- [Cleaned Data](https://github.com/imgarylai/mlfp/wiki/Clean-data-%5BFinal%5D)
 
 # Group
 - [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
