@@ -6,7 +6,6 @@
 # Final report
 - [Final report](https://docs.google.com/document/d/1HiXTLzpYFIJQF3m2WsToZOyM2Ih_0OumRPxhDwBh444/edit?usp=sharing)
 - [Final Project Member Contributions [A template from my previous group project, written by a native speaker]] (https://github.com/imgarylai/mlfp/wiki/Final-Project-Member-Contributions)
-- [First_Last.Evaluation](https://piazza-resources.s3.amazonaws.com/is90ckkv7m217t/ivs9upzn8b23xr/First_Last.Evaluations.txt?AWSAccessKeyId=AKIAIEDNRLJ4AZKBW6HA&Expires=1480803363&Signature=1VnmCZZIkcbkOOivtzo7xnI4PBU%3D)
 - [Project Report Specifics](https://github.com/imgarylai/mlfp/wiki/Project-Report-Specifics)
 - [Result](https://github.com/imgarylai/mlfp/wiki/result)  
 - [code everything] (https://github.com/imgarylai/mlfp/wiki/code)  
