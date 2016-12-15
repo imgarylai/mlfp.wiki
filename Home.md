@@ -1,31 +1,23 @@
-# Proposal & Discussion
+# Course Submission
 - [First proposal - 2016/10/12](https://docs.google.com/document/d/1_1TxTtJzlv_GnQfbxr8VWWeJezyenDU2rHDLW-pHOU4/edit)
-- [First proposal feedback - 2016/10/13](https://github.com/imgarylai/mlfp/wiki/First-Proposal-Feedback) 
 - [Presentation](https://docs.google.com/presentation/d/1OYh_S0EGjaoOusgjjPFBwqomw6yZGRW3tpjmjZ9COOo/edit?usp=sharing)
-
-# Final report
 - [Final report(Google doc)](https://docs.google.com/document/d/1HiXTLzpYFIJQF3m2WsToZOyM2Ih_0OumRPxhDwBh444/edit?usp=sharing)
 - [Final report(Overleaf)] (https://www.overleaf.com/7343557fywjvdffzphp#/25423095/) 
-- [Project Report Specifics](https://github.com/imgarylai/mlfp/wiki/Project-Report-Specifics)
-- [Result](https://github.com/imgarylai/mlfp/wiki/result)  
-- [code everything] (https://github.com/imgarylai/mlfp/wiki/code)  
-- [GA fig] (https://github.com/imgarylai/mlfp/wiki/GA-figure)  
- 
 
-# Data
+# Course Requirement
+- [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
+- [Project Report Specifics](https://github.com/imgarylai/mlfp/wiki/Project-Report-Specifics)
+- [First proposal feedback - 2016/10/13](https://github.com/imgarylai/mlfp/wiki/First-Proposal-Feedback) 
+
+# Data Download
 - [Original Data](https://github.com/imgarylai/mlfp/wiki/Original-Data)
 - [Cleaned Data](https://github.com/imgarylai/mlfp/wiki/Clean-data-%5BFinal%5D)  
 
-# Group
-- [Important dates](https://github.com/imgarylai/mlfp/wiki/Important-dates)
+# Group Discussion
 - [Basic view of BRCA data](https://github.com/imgarylai/mlfp/wiki/Basic-view-of-BRCA-data)
 - [Preprocessing](https://github.com/imgarylai/mlfp/wiki/Preprocessing)
 - [Dimensionality reduction](https://github.com/imgarylai/mlfp/wiki/Dimensionality-reduction)
 - [Feature Extraction](https://github.com/imgarylai/mlfp/wiki/Feature-extraction)
-
-# Tools
-
-- [Python package for survival analysis](http://lifelines.readthedocs.io/en/latest/)
 
 # Course resource
 - [Stepwise](https://www.cs.princeton.edu/courses/archive/fall08/cos436/Duda/FS/FS_home.htm)
@@ -34,6 +26,10 @@
 - [Deep Cox (TA)](https://arxiv.org/pdf/1609.08663.pdf)
 - [Deep exponential models for survival analysis](https://arxiv.org/pdf/1608.02158.pdf)
 - [CI vs likelyhood](http://papers.nips.cc/paper/3375-on-ranking-in-survival-analysis-bounds-on-the-concordance-index.pdf)  
+- [Python package for survival analysis](http://lifelines.readthedocs.io/en/latest/)
   
 # Others
-[Library room reservation](http://sdl-resource-scheduler.emory.edu/booking/WML_GroupStudy)
+- [Library room reservation](http://sdl-resource-scheduler.emory.edu/booking/WML_GroupStudy)
+- [code everything] (https://github.com/imgarylai/mlfp/wiki/code)  
+- [GA fig] (https://github.com/imgarylai/mlfp/wiki/GA-figure)  
+- [Result](https://github.com/imgarylai/mlfp/wiki/result)  
