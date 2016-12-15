@@ -9,6 +9,8 @@
 - [Project Report Specifics](https://github.com/imgarylai/mlfp/wiki/Project-Report-Specifics)
 - [Result](https://github.com/imgarylai/mlfp/wiki/result)  
 - [code everything] (https://github.com/imgarylai/mlfp/wiki/code)  
+- [GA fig] (https://github.com/imgarylai/mlfp/wiki/GA-figure)  
+ 
 
 # Data
 - [Download Data](https://goo.gl/s4LcsO)
