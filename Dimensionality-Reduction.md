@@ -2,9 +2,9 @@
 Dimensionality reduction or dimension reduction is the process of reducing the number of random variables under consideration, and can be divided into **feature selection** and **feature extraction**.
   
  *  **feature selection**: select a subset of the original feature set.
-  * filter: **衡量**每个特征的重要性，然后对其进行排序，筛选的时候或者选择前N个，或者前%X
+  * filter: **meature** the importance of each feature，ranking，and select top x%
     * PCA/FA/LDA
-  * wrapper: 将子集的选择看作是一个搜索寻优问题，生成不同的组合，对组合进行评价，再与其他的组合进行比较
+  * wrapper: evaluate each subset, keep good delete bad, re-conbine, so on so forth. 
     * SVM
     * RandomForest
   * embedded: 
@@ -24,7 +24,7 @@ In text data, features might be size of characters or some global features of th
 ### Linear:  
 
 - PCA (**P**rincipal **C**omponent **A**nalysis)  
-  - [PCA原理](http://blog.sina.com.cn/s/blog_61b8694b0101jg4f.html)
+  - [PCA principle](http://blog.sina.com.cn/s/blog_61b8694b0101jg4f.html)
 - MDS (**M**ulti**D**imensional **S**caling)
 - LDA (**L**inear **D**iscriminant **A**nalysis)
   - [Supervised dimensionality reduction](http://stats.stackexchange.com/a/161396/133817)
@@ -37,5 +37,5 @@ In text data, features might be size of characters or some global features of th
 - LPP (**L**ocality **P**reserving **P**rojections)
 
 ## Reference:
-- [多种降维算法](http://chenrudan.github.io/blog/2016/04/01/dimensionalityreduction.html)
-- [干货：结合Scikit-learn介绍几种常用的特征选择方法](http://www.tuicool.com/articles/ieUvaq)
+- [Multiple dimensional reduce method](http://chenrudan.github.io/blog/2016/04/01/dimensionalityreduction.html)
+- [Very good resource:combine Scikit-learn introduced some method](http://www.tuicool.com/articles/ieUvaq)
